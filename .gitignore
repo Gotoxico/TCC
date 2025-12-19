@@ -205,3 +205,11 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# MATLAB files
+*.mat
+
+# Image files
+*.tiff
+*.tif
+*.png
